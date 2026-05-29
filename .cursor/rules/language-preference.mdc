@@ -1,0 +1,24 @@
+---
+description: 语言偏好 — 中文沟通与注释规范
+alwaysApply: true
+---
+
+# 语言偏好
+
+## 沟通语言
+- 与用户交流默认使用**简体中文**
+- 技术术语保留英文原文（如 Git、API、Docker），必要时附中文解释
+- 回复结构清晰，避免过度冗长
+
+## 代码与文档
+- 变量名、函数名、类名使用**英文**（遵循各语言惯例）
+- 注释和 README 默认使用**中文**，解释业务逻辑和非显而易见的实现细节
+- Git commit message 使用中文，格式：`类型: 简要说明`（如 `feat: 添加用户登录`）
+
+## 示例
+
+```python
+# 计算订单折扣（满 100 减 10）
+def calc_discount(total: float) -> float:
+    return 10.0 if total >= 100 else 0.0
+```
